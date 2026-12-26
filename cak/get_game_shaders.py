@@ -2,7 +2,9 @@
 
     python get_game_shaders.py "<WWE 2K26 folder>" <output folder> --bakery <Bakery.CLI.exe>
 
-The game folder is only read. Bakery (by Nenkai) opens the game's .cak archives. A pack can be in several
+This is a shortcut: you can also export the folder YukesShaders with CakeView (docs/02-building.md, step B.1).
+
+The game folder is only read. Bakery (github.com/Nenkai/Bakery) opens the game's .cak archives. A pack can be in several
 archives, because updates bring newer ones; all of them are copied, and build_shaders.py takes the right one.
 The files belong to the game's makers: use them on your own PC, and never upload them.
 """

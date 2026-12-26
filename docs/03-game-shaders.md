@@ -139,7 +139,8 @@ and the screen works, and you can begin with the real thing.
 
 A patch fits exactly one version of a shader; `build_shaders.py` checks that before it changes anything. After an update:
 
-1. Run `get_game_shaders.py` again. If only *some* packs changed, the others still work.
+1. Export the shader packs again (step B.1 of [Building it](02-building.md#b-hardwaycak)). Updates can bring new
+   `bakedfile*.cak` archives: look for `YukesShaders` in those too. If only *some* packs changed, the others still work.
 2. For a changed pack, compare the old and the new shader as text. Often only the numbers moved. The entries in
    `patches/<pack>.json` are `[first line, line after the last, block, the game's values it uses]`; correct lines, values
    and the `from` checksum.

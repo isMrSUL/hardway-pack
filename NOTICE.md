@@ -13,7 +13,7 @@ It does **not** cover:
 - **[Dear ImGui](https://github.com/ocornut/imgui)** by Omar Cornut, used for the F4 menu. It has its own MIT license.
   It is not included; if you publish a `hardway.asi` with the menu, include Dear ImGui's license text too.
 
-Tools used, each with its own terms: Bakery (by Nenkai), CakeHook and CakeView (PWMods), Microsoft's Windows SDK (dxc).
+Tools used, each with its own terms: CakeHook and CakeView (PWMods), Bakery (by Nenkai, optional), Microsoft's Windows SDK (dxc).
 
 This is a fan project. It is not made, supported or approved by 2K, Visual Concepts or WWE. All names and trademarks
 belong to their owners.

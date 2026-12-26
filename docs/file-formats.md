@@ -69,4 +69,4 @@ With `[Capture] Enabled=1`, the plugin saves the pictures that the game uploads 
 
 ## .ysh and .cak
 
-These are the game's formats. See [The game's shaders](03-game-shaders.md) for `.ysh`. For `.cak`, use Bakery or CakeView.
+These are the game's formats. See [The game's shaders](03-game-shaders.md) for `.ysh`. For `.cak`, use CakeView.

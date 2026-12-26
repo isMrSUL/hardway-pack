@@ -10,7 +10,7 @@ way round.
 | Plugin | **Visual Studio 2022** or its free Build Tools, with "Desktop development with C++". This includes the compiler, CMake, Ninja and a Windows SDK. |
 | Both | **Windows SDK 10.0.26100.0**. It has `dxc`, Microsoft's shader compiler. Other versions may work; with this one the shaders come out byte for byte as in v1.0. |
 | Shaders, tests | **Python 3.10 or newer**. No extra packages. |
-| hardway.cak | Your own copy of **WWE 2K26**, **Bakery** (`Bakery.CLI.exe`, by Nenkai) to unpack, and **CakeView** (by PWMods) to pack. |
+| hardway.cak | Your own copy of **WWE 2K26**, and **CakeView** (by PWMods) to unpack and pack `.cak` files. |
 | Playing | **CakeHook** (by PWMods), which loads `.asi` and `.cak` mods. |
 
 ## A. The plugin
@@ -38,13 +38,20 @@ CMake first turns each shader in `plugin/shaders` into a byte array, so the fini
 
 The game's files are not in this repository, so you take them from your own game. The commands only read the game folder.
 
-1. **Copy the shader packs out of the game.** In the `cak` folder:
+1. **Copy the shader packs out of the game.** Make a folder `game` in this repository, with a folder for each archive in
+   it. Open the archive in CakeView, find the folder `YukesShaders`, and export it:
 
-   ```
-   python get_game_shaders.py "C:\Program Files (x86)\Steam\steamapps\common\WWE 2K26" ..\game --bakery C:\Tools\Bakery\Bakery.CLI.exe
-   ```
+   | Open in CakeView | Export `YukesShaders` to |
+   |---|---|
+   | `bakedfile01.cak` | `game\bakedfile01` |
+   | `bakedfile03.cak` | `game\bakedfile03` (newer versions of some packs) |
 
-2. **Put the mod's code in:**
+   Keep the two apart, or the files overwrite each other. The next step finds the right version by itself.
+
+   *Prefer the command line? `cak/get_game_shaders.py` does this step in seconds. It needs
+   [Bakery](https://github.com/Nenkai/Bakery) by Nenkai instead of CakeView.*
+
+2. **Put the mod's code in.** In the `cak` folder:
 
    ```
    python build_shaders.py ..\game ..\out\hardway
@@ -54,12 +61,8 @@ The game's files are not in this repository, so you take them from your own game
    are not, but there was no error, the result is still valid. The plugin then needs the new list from step 5.
    If a pack is "from another version of the game", see [When the game is updated](03-game-shaders.md#when-the-game-is-updated).
 
-3. **Add the five blood and sweat textures.** Unpack the release `hardway.cak` and copy its `Characters` folder and
-   `_textures.tdb` into `out\hardway`:
-
-   ```
-   Bakery.CLI.exe unpack-cak -i C:\Downloads\hardway.cak -o C:\Temp\release
-   ```
+3. **Add the five blood and sweat textures.** Open the release `hardway.cak` in CakeView and export its `Characters`
+   folder into `out\hardway`. If you see a file `_textures.tdb`, export it too.
 
    You can leave them out, or make your own. Then blood stains and sweat look more like the unmodified game's.
 
@@ -72,9 +75,6 @@ The game's files are not in this repository, so you take them from your own game
 
    `0x99` stands for WWE 2K26. With its standard settings, CakeView writes `hardway.cak` straight into the game's
    `mods` folder. **Choose the name now:** the name is part of the encryption, so a .cak cannot be renamed later.
-
-   *Bakery can pack too (`bake -v 9.9 --encrypt-header`). Such a pack was unpacked again and all shaders and textures
-   were intact, but it has not been tried in the game, and it is marked a little differently from the released one.*
 
 5. **Give the plugin the new list.** Put `hardway_shaders.txt` next to `hardway.asi`.
 
