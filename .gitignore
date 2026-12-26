@@ -1,0 +1,19 @@
+# build results
+build/
+out/
+__pycache__/
+*.asi
+*.pdb
+*.obj
+*.exe
+
+# never publish the game's files, or a pack made from them
+*.cak
+*.ysh
+*.dds
+*.tex
+*.tdb
+game/
+
+# downloaded separately, see plugin/third_party/README.md
+plugin/third_party/imgui/

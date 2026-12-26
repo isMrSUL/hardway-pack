@@ -1,0 +1,154 @@
+# digest  head|body  shader - written by build.py, read by the plugin (B2)
+2c0828a36618ce1a56592d22b006e89d body 02_ps 4 15 grav
+bd192e3ba448f6631533da7e6254212e body 06_ps 4 16 grav
+008ca12247142c03da804ba88239baa3 body 08_ps 4 17
+48be8b8c56c80e654eb5570f47e1db59 body 10_ps 4 18
+be427b123c7714285783adbb31a729aa body 12_ps 4 14 grav
+4fd289ed7a6766f88e4463b71c5b59dc body 13_ps 4 15 grav
+1b0f3337c3547d2d98b94e8f7803755e head 02_ps 4 19 grav
+024cf4ee8d003e43f26b3e5eb5b1f597 head 06_ps 4 19 grav
+0ceda98003af44095cc978fc25c6d6f0 head 08_ps 4 21
+7e6ae50ce850fcb800152fba64f36aed head 10_ps 4 21
+1b44b7abd07b551fd07b1c31f3f19472 head 12_ps 4 17 grav
+746d1d4fe34280a4c03003616a1fb359 head 13_ps 4 17 grav
+197397acbb8626dd2d93ab579056ae91 mat 109_ps -1 -1 grav
+004d60012f44311ec8c481d650aa55bb mat 110_ps -1 -1 grav
+e4449a6edf9541dfac6c845129c917af mat 111_ps -1 -1 grav
+d53d804a3694bf154a98cb4f7b0a145d mat 112_ps -1 -1 grav
+a81f1b5574a16094958164cbd65f4f90 mat 113_ps -1 -1 grav
+875faac837ad4832aa657ead014af2f5 mat 117_ps -1 -1 grav
+11a4bff1a4d5d05f182e8cc23eba600a mat 11_ps -1 -1 grav
+342fbc88ff9882974d963e883a65cd0a mat 123_ps -1 -1 grav
+68fa201dc9654b48227a90fb2e770088 mat 125_ps -1 -1 grav
+b55906a284e7e92068fc732d54684574 mat 12_ps -1 -1 grav
+d5f9e299ae5ffd013f05a8e48c50cf09 mat 13_ps -1 -1 grav
+39ddb760488bcd5a32eac4045729e851 mat 141_ps -1 -1 grav
+d2c14f4a851d0bcba127d1bd99295297 mat 14_ps -1 -1 grav
+617737fd9b0bf44a24dc410f5d885e07 mat 156_ps -1 -1 grav
+5741f26e0eadc6cd30c3da4c6ae38a2e mat 157_ps -1 -1 grav
+81bd6a4a7d74d8601c6a94e9240ea0f4 mat 158_ps -1 -1 grav
+f381ebb3907e598adc9ac2cbd0926d80 mat 159_ps -1 -1 grav
+1a9b4edeea4f41c3dbc36a45298877f3 mat 15_ps -1 -1 grav
+22d81a7bbb5cc37645141ff5fdf53783 mat 160_ps -1 -1 grav
+97ed4cf698e4e215846683882b3a05e0 mat 163_ps -1 -1 grav
+fd6a591c037627075f13f400c2612bc4 mat 170_ps -1 -1 grav
+36b4eaef36cdb567355334dc6ed004d9 mat 171_ps -1 -1 grav
+43b4c59aa368958efe4aaef034ddb309 mat 182_ps -1 -1 grav
+122036cc0afcba2d31ab8dd457f91618 mat 18_ps -1 -1 grav
+aadd9a6ef83d13b3c09b26defe7b9a22 mat 27_ps -1 -1 grav
+32025142178f33e511f90c115ea7d51f mat 28_ps -1 -1 grav
+d01962b705c3c3c8c43a6860630be56d mat 49_ps -1 -1 grav
+21ac6377e591f384ab175acd1d82ee19 mat 64_ps -1 -1 grav
+4e8b6c61599d736b3c4c87a0ff8c2ce0 mat 65_ps -1 -1 grav
+169279cdb8b086964a8adf6de3ec45a0 mat 66_ps -1 -1 grav
+4922cb95057d6086c76cf3a85e96700e mat 67_ps -1 -1 grav
+e9028cd4b319e0b1e3937dd555fb1ec1 mat 68_ps -1 -1 grav
+1020870a7ee768dfadfd652a9c9f7b39 mat 71_ps -1 -1 grav
+4ae6a68be15290b221a20d3f6d5dc569 mat 80_ps -1 -1 grav
+db70694c295791291c1738a2b5039d8d mat 81_ps -1 -1 grav
+3559ec56d4c83f46938a771d4c2340cc mat 92_ps -1 -1 grav
+3570c6a8295f039facc8fe4c30abc7f6 mat 04_ps -1 -1 grav
+29cc8161f26174c8a8cfeb6f7df2f0fe mat 05_ps -1 -1 grav
+3e3ed7023c88905a7c0283b039893d2d mat 08_ps -1 -1 grav
+5d7e792595e036e4ca7eefc7a8195dbe mat 09_ps -1 -1 grav
+b88876c80079004e612fc0fd65f37ab1 mat 12_ps -1 -1 grav
+6dd54c5da0ed1ae93807a1e963ec0e99 mat 13_ps -1 -1 grav
+86aef25bf755fd2ecf72fc8226f67597 mat 16_ps -1 -1 grav
+3c5bffb26ede8f5758c68aab418436b4 mat 17_ps -1 -1 grav
+44e5625e9c723584897ce1c28c2c450e mat 20_ps -1 -1 grav
+c1d0cebe81880ea8a84a4e32d93a4214 mat 21_ps -1 -1 grav
+38f98f243f79909e549f1b54180ed714 mat 24_ps -1 -1 grav
+cdd6fa07d76c9cad555b2e32fef37957 mat 25_ps -1 -1 grav
+2a75de7146b8a071bc7d3694f88dc342 mat 37_ps -1 -1 grav
+03021701d9bca0db17ea2c8ca3f8df17 mat 38_ps -1 -1 grav
+5ae459fc673a25d115397d8017166ea7 mat 41_ps -1 -1 grav
+a41a4e3f37f7330dc4aac984ca93a234 mat 42_ps -1 -1 grav
+31272e49706b4084866da3da1917c9c0 mat 45_ps -1 -1 grav
+79588a5409d3dd217d609f635b7dd4e4 mat 46_ps -1 -1 grav
+50c77e8078e33a40acf8e7d6c139928f mat 49_ps -1 -1 grav
+558bda1f544deb5525629a9304c1019b mat 50_ps -1 -1 grav
+8a81a646c87cad55019c0874bfefb00d mat 53_ps -1 -1 grav
+93c6de70bca06646565a3f381d864da7 mat 54_ps -1 -1 grav
+447c736099daa9225a0fcb080d1080ea mat 57_ps -1 -1 grav
+4d0a6f70f7c0587346a9b4443d1e5957 mat 58_ps -1 -1 grav
+5878fc855382e4fc569f6446a5b9cd8e mat 113_ps -1 -1 grav
+196d95397eea2b5b6af95252360d5dfd mat 121_ps -1 -1 grav
+5be1ccda8e7f24344403c1a44ea73c88 mat 122_ps -1 -1 grav
+b652f2fc43773401d217f6e0629199f6 mat 123_ps -1 -1 grav
+5ea0c930a3f61ba6da1da06e83702165 mat 124_ps -1 -1 grav
+93f798f7baa887a96111e0bcd435d151 mat 125_ps -1 -1 grav
+6384c17a8de772b0f91591ca0e649be7 mat 126_ps -1 -1 grav
+c1f613b5954c74420c622c10d58197e2 mat 127_ps -1 -1 grav
+a3a8e6b3bdcaab0450d78bc7a9333fb5 mat 128_ps -1 -1 grav
+141b0637167f4cfa84003b1aa1dc363c mat 129_ps -1 -1 grav
+bf82cccae74d4bcf91c1ebbbe5c43b72 mat 135_ps -1 -1 grav
+d8960ccc78ad8485fd8ecce542cac4cf mat 138_ps -1 -1 grav
+5ad57def2651e027b7596c2c532ec6fe mat 144_ps -1 -1 grav
+157c73e7373995106a5c4123ff904d40 mat 155_ps -1 -1 grav
+1e634e10e076058dcfdddd29cac8db5c mat 156_ps -1 -1 grav
+4e88b2d83bec442380b4e97e4e176ab8 mat 157_ps -1 -1 grav
+77af4a3304f60e3275c6decf2be9871f mat 158_ps -1 -1 grav
+926bde675ebd26dcdb55cbec53672ea3 mat 159_ps -1 -1 grav
+450400217d7128f4aeb744bdfba19be7 mat 160_ps -1 -1 grav
+fd95d00a9d60fcb794c2ec39b08a6acc mat 161_ps -1 -1 grav
+ab93e352403b3243411abc2d1e632808 mat 162_ps -1 -1 grav
+705ade47c12b128287713687ef15ab3d mat 163_ps -1 -1 grav
+b508a12777cf26372c20acbb62cc203e mat 16_ps -1 -1 grav
+86bcee9deb24d6d512df4c04ec60a1d5 mat 170_ps -1 -1 grav
+91d5cc2201ac562ba84ebb098d534f42 mat 171_ps -1 -1 grav
+418f314fb3eb1d4c9d12faf70bdca6b1 mat 172_ps -1 -1 grav
+6ad354229c1665fcef8d14291ef83ad6 mat 17_ps -1 -1 grav
+46b58360f74b8dcb8275e556711a9270 mat 18_ps -1 -1 grav
+08d76e3cb8188a4b559a9ff87faacb41 mat 19_ps -1 -1 grav
+9557cd505990ff42b8541367cda995c3 mat 20_ps -1 -1 grav
+aee57530d0ec638cd2e25b524eaa38ea mat 22_ps -1 -1 grav
+b7789bf7999dca3f6973bf31a1f07016 mat 24_ps -1 -1 grav
+6e1c30819889203b46cb51c08a905fb1 mat 25_ps -1 -1 grav
+ddbd1c54ac199d6507a862d65da58ad2 mat 27_ps -1 -1 grav
+9ab1cacd0f400599f2353909eec22c56 mat 35_ps -1 -1 grav
+3e1091f8c88b57621312649a91f3ce59 mat 38_ps -1 -1 grav
+44552a07b076b4ce0d795374abcdd61f mat 57_ps -1 -1 grav
+03f13e1ad8736dbb19c84c001642b814 mat 76_ps -1 -1 grav
+99ed28792af83e50769f591b468c1d32 mat 77_ps -1 -1 grav
+1f5668d77bcf7cb706a911b66e685a08 mat 78_ps -1 -1 grav
+503cfe773a7419ce1ac664dc5aa37f14 mat 79_ps -1 -1 grav
+b274a2e82b6555dc4dcae523913925a2 mat 80_ps -1 -1 grav
+55f4200ebcb96e2cd89b87bf7f45e35f mat 81_ps -1 -1 grav
+c425c206275e760a20092c24fcb3c3ff mat 84_ps -1 -1 grav
+92fe5b5e50fa198c4eca1ca9c22406fa mat 85_ps -1 -1 grav
+a592252bce2d067548c96093f3d4fc60 mat 86_ps -1 -1 grav
+c4da431e8235029d5c6201a31730d125 mat 95_ps -1 -1 grav
+cfe40bc511ecdbfb78cc09e34a753d30 mat 96_ps -1 -1 grav
+c70724b4e689f42d2936d7042f867ac9 liquid 01_ps -1 -1
+06668a8e69eae3c8b43bd5a2375168d2 liquid 03_ps -1 -1
+d21b20212367882456d6a3ded7b244c6 liquid 04_ps -1 -1
+21d00504c0b909231e4cdd85688b41d6 liquid 05_ps -1 -1
+b450ab7588c4a40e570f29b0dd2f7e3b liquid 08_ps -1 -1
+a622cda6b0eecd245620d486cfe9b7cc liquid 09_ps -1 -1
+07ac77fa9245a53cb62367596017a93b liquid 11_ps -1 -1
+ae4ebfdd21570a77ea3c7ec847ac293c liquid 12_ps -1 -1
+dfa8caf7de97a43d9b90caef87fdb584 liquid 14_ps -1 -1
+2e2b104eab4032c796d70df972ef6ba4 liquid 15_ps -1 -1
+2a0ddac0c35378917f15910b09d6cffb liquid 17_ps -1 -1
+a84365bababb6ba1b01d2f12d3e1186c liquid 20_ps -1 -1
+5fd5312c83a1d257d41acc034d57dff6 liquid 21_ps -1 -1
+8500fcd6337de00710517c34c43a08b6 gear 00_vs -1 -1 grav
+8f26ae90060c498cd90eff731cde65ae gear 01_ps -1 -1 grav
+6dac2f154a424dab7c4e6341907b0e51 gear 06_ps -1 -1 grav
+3a6fc518c4e3bb519f4a2bd0231ddcf6 gear 07_ps -1 -1 grav
+1bea2d5b686e12a3c04123d375160327 gear 09_ps -1 -1 grav
+069cd3cfd6747aead68b23ddbe9c6ef3 gear 10_ps -1 -1 grav
+0c201d04fd2eb43416c74d1a981172d9 gear 11_vs -1 -1 grav
+0fe35191a62d030d229894d536930b86 gear 18_ps -1 -1 grav
+566b2d54cb1f5e51c8cd0e9c05c4bd2c gear 19_ps -1 -1 grav
+3e64962953030b777c0c0b115777a82c gear 20_ps -1 -1 grav
+0b7309fa73bfe5a010e1f40cd7bceac3 gear 21_ps -1 -1 grav
+28ba9de63b446a093621707754eaf5ab gear 22_ps -1 -1 grav
+0456f30b00d5ed25f43a1e4b4d90eaf1 gear 23_ps -1 -1 grav
+88338039b7bb0c007f1dc72e88a6dd2b gear 24_ps -1 -1 grav
+e66b8e7249397d1299751750e8f8778a liquid 00_cs -1 -1
+eee8047a5e2821e242d3e204d00f5fd8 liquid 02_ps -1 -1
+b42ee40ded9dc0660467e3327613f19b liquid 04_ps -1 -1
+3750ac874c9476d15e115241259b94e2 liquid 05_cs -1 -1
+b2f1afb7687cf977138d5b885d9cf557 liquid 06_cs -1 -1
+0a4082f348742633e9a66e68d8c62b54 liquid 07_cs -1 -1

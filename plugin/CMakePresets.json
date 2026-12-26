@@ -1,0 +1,23 @@
+{
+    "version": 3,
+    "configurePresets": [
+        {
+            "name": "release",
+            "displayName": "Release, with the F4 menu",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build/release",
+            "cacheVariables": { "CMAKE_BUILD_TYPE": "Release" }
+        },
+        {
+            "name": "release-nomenu",
+            "displayName": "Release, without the menu (no Dear ImGui needed)",
+            "inherits": "release",
+            "binaryDir": "${sourceDir}/build/release-nomenu",
+            "cacheVariables": { "HARDWAY_MENU": "OFF" }
+        }
+    ],
+    "buildPresets": [
+        { "name": "release", "configurePreset": "release" },
+        { "name": "release-nomenu", "configurePreset": "release-nomenu" }
+    ]
+}
